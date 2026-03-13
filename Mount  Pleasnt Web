@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Jake Jolifier Crowdsourcing</title>
+    <style>
+      body{background: rgb(255, 182, 193);
+        
+      }
+      
+      h1{color: rgb(107, 9, 184);
+      }
+      
+      p1{font-family: sans-serif
+        
+      }
+      p1{font-style: oblique}
+    
+    
+    </style>
+  </head>
+  <body>
+    <h1>The Worlds Mouth</h1>
+    <img src="Jolifier--banner.png" alt="Image description" />
+    <p class="author">By Jake Jolifier</p>
+    <h2>Categories</h2>
+    <li><a href="#Purpose">Purpose</a>
+    <li><a href="#Effects">Effects and Impacts</a>
+    <li><a href="#Technical">Technical Aspects</a>
+    <li><a href="#Refrences">Refrences</a>
+     
+      <h2 id="Purpose">Purpose</h2>
+   <p1>Crowdsourcing is important to people today since everyone needs help at something.<a href="https://en.wikipedia.org/wiki/Crowdsourcing"><em>Crowdsourcing</em></a>
+      is a way for people all around the world to use other people to obtain information or get a task done these things can go paid or unpaid sometimes.
+    <img src="crowdsourcing.asp-final-7a1d5dcc4f3b45c38c0a5050354f66f4.png" alt="Image description" width="300"/>
+   
+      <h1 id="Effects">Effects and Impacts</h1>
+      <h3><li><a href="#Benifits">Benifits/Harmful effects</a>
+       <li><a href="#Impact">Impact</a>
+       <li><a href="#Used">Used in somthing else?</a>
+        </li>
+    </h3>
+      <h2 id="Benifits">Benifits/Harmful effects</h2>
+     <p>The benifits of <strong>crowdsourcing</strong> ar
+      <ol>
+        <li>You can get mulyiple ideas at once in a short amount of time
+        <li>Saves cost on paying people to work for you 
+        <li> You could obtain customers that are already invensted in ur idea
+        </ol>
+    
+      The Harms of <strong>crowdsourcing</strong> are
+    <ol>
+      <li>People can negatively effect your idea by spread false information.
+      <li>If you are having random people work on a project with you, the result of what you're trying to make isnt going to match your original image.
+      <li>Lastly over time the more people added to your project the less control you will have.
+    </ol>
+    </p>
+  
+  <h2 id="Impact">Impact</h2>
+  <p><strong>Crowdsourcing</strong> has impacted many things in the world such as companies, designs, and projects throught the world. An example of <strong>crowdsouring</strong> at work is the company <a href="https://ideas.lego.com">LEGO</a> They allow customers to send in ideas for sets which they go on to make.</p>
+<img src="lego-ideas-3.png" alt="Image description" width="350"/>
+  
+  <h2 id="Used">Used in somthing else?</h2>
+ <p><strong>Crowdsouring</strong> is used in compaines. Since <strong>crowdsourcing</strong> allows companies to obtain workers all around the world with little difficulty. Giving compaines many arrays of different skills to work with</p>
+  
+        <h1 id="Technical">Technical Aspects</h1>
+  <h3>
+    <li><a href="#joining">How do users join?</a>
+  <li><a href="#internet">Using the internet for crowdsourcing</a>
+  </h3>
+  
+  <h2 id="joining">How do users join?</h2>
+  <p>If people want to start getting into <strong>crowdsourcing</strong> or even to start an idea and look for people to help it all starts with spreading the word around. People usally get into by someone asking others on the internet on different websites such as <a href="https://twitter.com/crowdsourcing?lang=en"><em>twitter</em></a> or <a
+  href="https://www.reddit.com/r/Crowdsourcing/"><em>reddit</em></a>
+  where u can find a community and that has like minded people like you.
+  </p>
+  
+  <h2 id="internet">Using the internet for crowdsourcing</h2>
+  <p> The internet allows people to submit ideas from anywhere leading to <strong>crowdsourcing</strong> being world wide. Now its as easy as clicking a link answering a few questions or even and writing your idea in and boom <strong>crowdsourcing</strong> working at it finest.
+  
+  <h1 id="Refrences">Refrences</h1>
+  <h2>
+  <ol>
+    <li><a href="https://www.ispo.com/en/markets/what-crowdsourcing-definition-advantages-tips">ISPO by:Joscha Thieringer(2022)
+    <li><a href="https://www.investopedia.com/terms/c/crowdsourcing.asp#:~:text=Crowdsourcing%20allows%20companies%20to%20farm,costs%20of%20in-house%20employees.">Investopedia by: MARSHALL HARGRAVE(2022)
+   </ol>
+      </h2>
+</body>
+</html>
